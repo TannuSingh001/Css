@@ -1,0 +1,26 @@
+.container{
+    height: 600;
+    border: 4px solid red;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+    /* gap: 10px; */
+    /* row-gap: 10px;
+    column-gap: 5px; */
+    flex-flow: wrap 4px;
+    justify-content: space-between;
+    align-items: stretch;
+    align-content: flex-end;
+}
+.box {
+     border: 2px solid blue;
+     padding: 30px;
+     margin: 1px;
+
+}
+#box-1{
+    order: 1;
+}
+#box-4{
+    order: 3;
+}

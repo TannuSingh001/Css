@@ -1,0 +1,18 @@
+.border{
+    border: 2px solid black;
+}
+.border-box{
+    border-radius: 6px;
+    border-top: 5px outset pink;
+}
+.margin{
+    margin-top: 30px;
+    padding: 50px;
+}
+.margin-2{
+    margin: 10px;
+}
+.height{
+    width: 56px;
+    height: 45px;
+}

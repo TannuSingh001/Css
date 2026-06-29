@@ -1,0 +1,33 @@
+h1 {
+    color: red;
+}
+h2.class-selector {
+    color: green;
+}
+h3#id-selector {
+    color: blue;
+}
+* {
+    color: purple;
+}
+h5, p {
+   font-size: 18px;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+input[type="text"] {
+    border: 1px solid #ccc;
+    padding: 5px;
+    background-color: white;
+}
+button:hover {
+   color: goldenrod;
+}
+p::first-letter {
+    color: red;
+    font-size: 40px;
+}
+
+input::placeholder{
+    color: gray;
+}

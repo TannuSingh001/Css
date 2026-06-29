@@ -1,0 +1,13 @@
+.font-family{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+     text-align: center;
+     text-transform: capitalize;
+     text-decoration: overline;
+
+}
+         p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
