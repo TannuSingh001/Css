@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style5.css">
+    <title>Modern css</title>
+
+</head>
+<body>
+    <h1> FLEXBOX</h1>
+ <div class="container">
+    <div class="box" id="box-1">box-1</div>
+    <div class="box" id="box-2">box-2</div>
+    <div class="box" id="box-3">box-3</div>
+    <div class="box" id="box-4">box-4</div>
+    <div class="box" id="box-5">box-5</div>
+    <div class="box" id="box-6">box-6</div>
+    <div class="box" id="box-7">box-7</div>
+    <div class="box" id="box-8">box-8</div>
+    <div class="box" id="box-9">box-9</div>
+ </div>
+ <!-- basic flex questions 10 -->
+  <div class="containers">
+    <div class="boe" id="boe-1">box1</div>
+    <div class="boe" id="boe-2">box2</div>
+    <div class="boe" id="boe-3">box3</div>
+  </div>
+  <!-- 2questions flex direction -->
+   <!-- flex-direction: row, row-reverse, column, column-reverse -->
+    <!-- 3questin -->
+     <!-- justify-content: flex-start, flex-end, center, space-between, space-around, space-evenly -->
+      <!-- ITS only work on main axis means row  -->
+       <!-- 4question alignment of items on cross axis means column
+       align-items: flex-start, flex-end, center, stretch, baseline -->
+       <!-- flexwrap: nowrap, wrap, wrap-reverse -->
+        <!-- flexwrap works when we have more items than the container width or height. It will wrap the items to the next line. -->
+        <!-- 6question -->
+         <!-- order means the order of the items in the flex container. It can be used to change the order of the items without changing the HTML structure. The default value is 0. The higher the number, the later it will appear in the order. The lower the number, the earlier it will appear in the order. The negative values are also allowed. The default value is 0. The higher the number, the later it will appear in the order. The lower the number, the earlier it will appear in the order. The negative values are also allowed. -->
+flex-grow: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+flex-shrink: 0, 1, 2, 3, 4,
+<!-- flex-grow means the item will grow to fill the available space in the container. The default value is 0, which means the item will not grow. The higher the number, the more it will grow. The lower the number, the less it will grow. The negative values are also allowed. The default value is 0, which means the item will not shrink. The higher the number, the more it will shrink. The lower the number, the less it will shrink. The negative values are also allowed. -->
+ <!-- Item expand nahi karega. -->
+  <!-- 7question -->
+   flex-shrink: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+   <!-- flex-shrink means the item will shrink to fit the available space in the container. The default value is 1, which means the item will shrink. The higher the number, the more it will shrink. The lower the number, the less it will shrink. The negative values are also allowed. The default value is 1, which means the item will shrink. The higher the number, the more it will shrink. The lower the number, the less it will shrink. The negative values are also allowed. -->
+   <!-- Item shrink karega. -->
+    <!-- 8question -->
+     <!-- flex-basis: auto, 0, 10px, 20px, 30px, 40px, 50px, 60px, 70px, 80px, 90px, 100px -->
+     <!-- flex-basis means the initial size of the item before any growing or shrinking. The default value is auto, which means the item will take up the space it needs based on its content. The higher the number, the larger the initial size. The lower the number, the smaller the initial size. The negative values are also allowed. The default value is auto, which means the item will take up the space it needs based on its content. The higher the number, the larger the initial size. The lower the number, the smaller the initial size. The negative values are also allowed. -->
+      <!-- 9question -->
+       flex: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+       <!-- flex means a shorthand property for flex-grow, flex-shrink and flex-basis. The default value is 0 1 auto, which means the item will not grow or shrink and will take up the space it needs based on its content. The higher the number, the more it will grow or shrink. The lower the number, the less it will grow or shrink. The negative values are also allowed. The default value is 0 1 auto, which means the item will not grow or shrink and will take up the space it needs based on its content. The higher the number, the more it will grow or shrink. The lower the number, the less it will grow or shrink. The negative values are also allowed. -->
+        <!-- 10question -->
+         <!-- align-self: auto, flex-start, flex-end, center, baseline, stretch -->
+         <!-- align-self means to override the align-items property for a specific item in a flex container. It can be used to change the alignment of a single item without affecting other items in the container. The default value is auto, which means it will inherit from align-items property of parent container. The higher the number, the more it will align itself to that side of cross axis. The lower the number, the less it will align itself to that side of cross axis. The negative values are also allowed. -->
+</body>
+</html>

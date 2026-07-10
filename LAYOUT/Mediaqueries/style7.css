@@ -1,0 +1,51 @@
+.box{
+    
+    background-color: blanchedalmond;
+    padding: 30px;
+    margin: 60px;
+    height: 80px;
+    width:500px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: row;
+/* align-items: center;
+    justify-content: center; */
+    justify-content: space-between;
+    
+}
+#box-1{
+    background-color: aquamarine;
+    border: 4px dashed red;
+    width: 400px;
+}
+#box-2{
+    background-color: rgb(255, 127, 253);
+    border: 4px dashed red;
+    width: 400px;
+}
+#box-3{
+    background-color: rgb(127, 140, 255);
+    border: 4px dashed red;
+    width: 400px;
+}
+
+
+/* @media (min-width: 500px){
+    .box{
+background-color: lightblue;
+
+    }
+      
+} */
+ @media (min-width:640) {
+.box{
+    flex-direction: column;
+
+}
+ }
+ @media (max-width:900px) {
+    .box{
+        flex-direction: row;
+       
+    }
+ }
