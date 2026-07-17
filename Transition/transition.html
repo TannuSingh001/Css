@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css transition </title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .btn{
+    height:50px;
+    width: 160px;
+    background-color:royalblue;
+    color: white;
+    border-radius:8px;
+    transition: 0.5s;
+  }
+  .btn:hover{
+  transform: scale(1.2) rotate(20deg);
+    background-color:orange;
+    cursor: pointer;
+
+  }
+</style>
+<body>
+  
+        <button class="btn">click me</button>
+        
+ 
+</body>
+</html>

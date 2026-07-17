@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>taskbar</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    }
+    .bar{
+        width:100px;
+        background-color: #605809;
+        height: 30px;
+      
+    }
+    .progress {
+   width:0;
+    height:100%;
+    background:green;
+
+    animation-name:fill;
+    animation-duration:5s;
+    animation-iteration-count:infinite;
+    animation-direction:alternate;
+    animation-fill-mode:forwards;
+    animation-timing-function:linear;
+
+}
+@keyframes fill{
+    0%{
+        width:0;
+    }
+    25%{
+        width:25%;
+    }
+    50%{
+        width:50%;
+    }
+    75%{
+        width:75%;
+    }
+    100%{
+        width:100%;
+    }
+}
+
+</style>
+<body>
+    <div class="container">
+    <p>Loading...</p>
+
+    <div class="bar">
+        <div class="progress"></div>
+    </div>
+</div>
+</body>
+</html>
